@@ -1,0 +1,22 @@
+.timer-box {
+  width: 320px;
+  margin: 40px auto;
+  padding: 20px;
+  text-align: center;
+  background-color: #f2faff;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+.title {
+  font-size: 22px;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.time-display {
+  font-size: 26px;
+  font-weight: bold;
+  color: #007bff;
+}
